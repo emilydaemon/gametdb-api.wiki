@@ -1,0 +1,3 @@
+- `/api/v1/$CONSOLE/title/$GAME_ID`
+- `/api/v1/$CONSOLE/covers/$GAME_ID`
+- `/api/v1/$CONSOLE/region_covers/$GAME_ID`
